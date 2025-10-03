@@ -1,0 +1,61 @@
+/* 背景設計 */
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #24c6dc, #514a9d);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  color: #333;
+}
+
+/* 主要容器 */
+#orders {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 600px;
+}
+
+/* 標題 */
+h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* 單筆訂單區塊 */
+.order {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+  transition: background 0.3s;
+}
+
+.order:hover {
+  background: #f7f7f7;
+}
+
+/* 按鈕 */
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: linear-gradient(90deg, #24c6dc, #514a9d);
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #514a9d, #24c6dc);
+}
